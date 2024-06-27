@@ -164,6 +164,14 @@ the command to be used to find all subdomains of a website are as follows:
 
 Nmap comes with a variety of NSE scripts located in the /usr/share/nmap/scripts directory. 
 
+Some common categories of vulnerability scripts include:
+
+vuln: General vulnerability checks
+
+exploit: Exploitation of known vulnerabilities
+
+auth: Authentication checks
+
 
 
 
