@@ -6,3 +6,14 @@ Splunk is a software platform designed for searching, monitoring, and analyzing 
 
 2. Using splunk web
 
+Using http://localhost:8000/en-US/app/launcher/home
+
+Access Splunk Web:
+
+Open a web browser and navigate to the URL of your Splunk instance (e.g., http://<splunk-server>:8000).
+
+Log in with your username and password.
+
+![2](https://github.com/sabu4947/Cyber-Lab/assets/54542719/8fee22ae-0769-4858-aafc-d0f51a405cf1)
+
+
