@@ -92,6 +92,9 @@ Command used here is as follows
 
 nmap -sV <ip> -oX result.xml
 
+![7](https://github.com/sabu4947/Cyber-Lab/assets/54542719/509c20eb-614a-4e2d-bfc1-c9164eb206f6)
+
+
 
 
 
