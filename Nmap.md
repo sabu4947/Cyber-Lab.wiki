@@ -68,6 +68,15 @@ We can see as mentioned in the image, we scan two times, one before enabling fir
 
 c) Use the NMAP command to scan a network and determine which devices are running
 
+the command used to scan network and identfiy the devices are as follows
+
+nmap -sn <ip>/<CIDR>
+
+Attacker
+
+![5](https://github.com/sabu4947/Cyber-Lab/assets/54542719/62d952b6-ad8f-4852-9242-163ae58ecdc3)
+
+
 
 
 
