@@ -28,6 +28,53 @@ Using the search functionality in Splunk involves writing queries using the Splu
 
 kali is highlighted here
 
+5.Using search term In filters we can use terms of keywords. Eg. fail*, failed, FAILURE
+
+![5](https://github.com/sabu4947/Cyber-Lab/assets/54542719/fc229d55-841b-4fda-8013-c36cf4f70356)
+
+6.What are commands ? 
+
+Commands in Splunk are used to transform, filter, and manipulate search results. They are an essential part of the Splunk Search Processing Language (SPL). Here's an overview of some of the most commonly used commands in Splunk:
+
+Types of Commands in Splunk
+
+Transforming Commands:
+
+stats: Produces summary statistics, such as count, sum, average.
+Example: index=web_logs | stats count by status_code
+
+chart: Creates visualizations like bar charts or line charts.
+Example: index=web_logs | chart count by status_code
+
+timechart: Creates time-series charts.
+Example: index=web_logs | timechart count by _time span=1h
+
+top: Lists the most common values of a field.
+Example: index=web_logs | top user_agent
+
+
+![6](https://github.com/sabu4947/Cyber-Lab/assets/54542719/6df8cdea-a75f-4688-97f3-20b59d58ae8c)
+
+7.What are knowledge objects? 
+
+In Splunk, knowledge objects are entities created to enrich, categorize, and manage data within the Splunk environment. These objects help users to derive more meaningful insights from raw data and make searches more efficient and informative.the types are as follows:
+*fields
+*event types
+*alerts
+*Lookups
+*Tags
+*Data Models
+
+8. Creating Reports Customize the report using visualization trick and statistics charts
+
+![7](https://github.com/sabu4947/Cyber-Lab/assets/54542719/b55d71d6-f866-478e-8553-a4e4f0643ac3)
+
+9.Creating Dashboards Creating new dashboard for User
+
+
+
+
+
 
 
 
