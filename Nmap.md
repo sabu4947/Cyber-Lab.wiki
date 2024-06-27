@@ -82,6 +82,9 @@ Vertical and horizontal scanning are techniques used in network reconnaissance t
 
 e) Use the NMAP command to scan multiple hosts
 
+![6](https://github.com/sabu4947/Cyber-Lab/assets/54542719/30b6837e-3fb9-439f-87ba-f81e4cd08d39)
+
+
 
 
 
