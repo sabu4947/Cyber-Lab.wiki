@@ -22,5 +22,12 @@ Using the search functionality in Splunk involves writing queries using the Splu
 
 ![3](https://github.com/sabu4947/Cyber-Lab/assets/54542719/d331b911-48b7-4f3d-8f78-4669255f9e7d)
 
+4.Exploring Events
+
+![4](https://github.com/sabu4947/Cyber-Lab/assets/54542719/8c9944b2-dc13-4eac-9cf4-4d9c2cd9c23f)
+
+kali is highlighted here
+
+
 
 
