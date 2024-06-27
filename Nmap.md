@@ -76,6 +76,10 @@ Attacker
 
 ![5](https://github.com/sabu4947/Cyber-Lab/assets/54542719/62d952b6-ad8f-4852-9242-163ae58ecdc3)
 
+d) What are vertical and horizontal scanning
+
+Vertical and horizontal scanning are techniques used in network reconnaissance to gather information about the hosts and services running on a network. These techniques are often used by both security professionals for legitimate security assessments and by attackers for malicious purposes.
+
 
 
 
