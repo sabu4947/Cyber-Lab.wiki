@@ -92,3 +92,4 @@ Vertical and horizontal scanning are techniques used in network reconnaissance t
 
 
 
+
