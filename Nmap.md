@@ -152,6 +152,19 @@ sudo nmap --script http-exif-spider <website>
 
 ![10](https://github.com/sabu4947/Cyber-Lab/assets/54542719/932f797d-0012-4edc-8bef-45dcf8a1bf78)
 
+3. Use NMAP NSE to find all subdomains of the website.
+
+All the nse scripts are loacated in /usr/share/nmap/scripts/
+
+the command to be used to find all subdomains of a website are as follows:
+
+![11](https://github.com/sabu4947/Cyber-Lab/assets/54542719/0f51f970-aadf-4bdf-9202-556b1c32ea67)
+
+
+
+
+
+
 
 
 
