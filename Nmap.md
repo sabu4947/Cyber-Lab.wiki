@@ -94,6 +94,20 @@ nmap -sV <ip> -oX result.xml
 
 ![7](https://github.com/sabu4947/Cyber-Lab/assets/54542719/509c20eb-614a-4e2d-bfc1-c9164eb206f6)
 
+h) Explain ping sweeping and Perform ping sweeping using Nmap
+
+Ping sweeping is a network scanning technique used to determine which IP addresses within a range of addresses are active and responsive. It involves sending ICMP (Internet Control Message Protocol) Echo Request packets to multiple IP addresses and waiting for Echo Reply responses. If a host responds, it is considered "up" or active.
+
+Ping sweeping is useful for network discovery and inventory, helping administrators and security professionals map out active devices within a network.
+
+command to peform ping sweep
+
+nmap -sn <target_subnet>
+
+![8](https://github.com/sabu4947/Cyber-Lab/assets/54542719/80b7db31-7246-42ab-985b-fe1374e02f4b)
+
+
+
 
 
 
