@@ -19,32 +19,54 @@ b) What is a firewall, and mention its types. Use the NMAP command to detect tha
 A firewall is a network security device or software that monitors and controls incoming and outgoing network traffic based on predetermined security rules. It establishes a barrier between a trusted internal network and untrusted external networks, such as the internet. Firewalls can prevent unauthorized access to or from a private network and are an essential part of any network security strategy.
 
 Types of Firewalls
+
 Packet-Filtering Firewall:
 
 Inspects each packet entering or leaving the network and accepts or rejects it based on user-defined rules.
 Operates at the network layer (Layer 3) of the OSI model.
 Examples: Cisco ACL, iptables.
+
 Stateful Inspection Firewall:
 
 Monitors the state of active connections and makes decisions based on the context of the traffic.
 Operates at the transport layer (Layer 4) of the OSI model.
 Examples: Check Point FireWall-1, Cisco ASA.
+
 Proxy Firewall:
 
 Acts as an intermediary between users and the resources they access, filtering messages at the application layer (Layer 7).
 Examples: Squid Proxy, Blue Coat ProxySG.
+
 Next-Generation Firewall (NGFW):
 
 Includes traditional firewall capabilities along with additional features such as application awareness, integrated intrusion prevention, and cloud-delivered threat intelligence.
 Examples: Palo Alto Networks, Fortinet FortiGate.
+
 Web Application Firewall (WAF):
 
 Specifically designed to protect web applications by filtering and monitoring HTTP traffic.
 Examples: ModSecurity, AWS WAF.
+
 Unified Threat Management (UTM):
 
 Combines several security functions, including firewall, antivirus, content filtering, and intrusion detection/prevention, into a single device.
 Examples: Sophos UTM, Fortinet UTM.
+
+Victim
+
+![3](https://github.com/sabu4947/Cyber-Lab/assets/54542719/09ccbe3c-275e-47c8-92bb-b0375866c6a2)
+
+Attacker
+
+the following is the command to be used
+
+nmap -sS <ip>
+
+![4](https://github.com/sabu4947/Cyber-Lab/assets/54542719/6efefb5d-114c-41f8-81ce-af23e193c381)
+
+We can see as mentioned in the image, we scan two times, one before enabling firewall and another enabling it.
+
+
 
 
 
