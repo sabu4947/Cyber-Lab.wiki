@@ -16,4 +16,11 @@ Log in with your username and password.
 
 ![2](https://github.com/sabu4947/Cyber-Lab/assets/54542719/8fee22ae-0769-4858-aafc-d0f51a405cf1)
 
+3.Using search 
+
+Using the search functionality in Splunk involves writing queries using the Splunk Search Processing Language (SPL) to find and analyze data stored in your Splunk instance
+
+![3](https://github.com/sabu4947/Cyber-Lab/assets/54542719/d331b911-48b7-4f3d-8f78-4669255f9e7d)
+
+
 
