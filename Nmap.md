@@ -146,6 +146,13 @@ Extract EXIF Data:
 
 Use tools like exiftool or Python libraries like PIL (Pillow) to extract EXIF data from the downloaded images.
 
+command to be used
+
+sudo nmap --script http-exif-spider <website>
+
+![10](https://github.com/sabu4947/Cyber-Lab/assets/54542719/932f797d-0012-4edc-8bef-45dcf8a1bf78)
+
+
 
 
 
