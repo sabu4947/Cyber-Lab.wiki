@@ -38,6 +38,11 @@
 
 ![9](https://github.com/sabu4947/Cyber-Lab/assets/54542719/693a9f70-4d1a-4084-a49f-0c7c18e87030)
 
+10.It will display realtime logs on splunk
+
+![10](https://github.com/sabu4947/Cyber-Lab/assets/54542719/f47db10f-dabf-47be-b84c-0ff525f87b85)
+
+
 
 
 
