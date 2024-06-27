@@ -80,6 +80,8 @@ d) What are vertical and horizontal scanning
 
 Vertical and horizontal scanning are techniques used in network reconnaissance to gather information about the hosts and services running on a network. These techniques are often used by both security professionals for legitimate security assessments and by attackers for malicious purposes.
 
+e) Use the NMAP command to scan multiple hosts
+
 
 
 
