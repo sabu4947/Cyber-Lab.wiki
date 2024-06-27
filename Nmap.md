@@ -160,6 +160,11 @@ the command to be used to find all subdomains of a website are as follows:
 
 ![11](https://github.com/sabu4947/Cyber-Lab/assets/54542719/0f51f970-aadf-4bdf-9202-556b1c32ea67)
 
+4. Perform a vulnerability scan on the target host using NMAP NSE.
+
+Nmap comes with a variety of NSE scripts located in the /usr/share/nmap/scripts directory. 
+
+
 
 
 
