@@ -172,6 +172,11 @@ exploit: Exploitation of known vulnerabilities
 
 auth: Authentication checks
 
+Command - nmap -sV --script=vuln <target ip>
+
+![12](https://github.com/sabu4947/Cyber-Lab/assets/54542719/5b039cb7-9cfe-4ea0-a290-caa1fd165123)
+
+
 
 
 
