@@ -66,6 +66,9 @@ nmap -sS <ip>
 
 We can see as mentioned in the image, we scan two times, one before enabling firewall and another enabling it.
 
+c) Use the NMAP command to scan a network and determine which devices are running
+
+
 
 
 
