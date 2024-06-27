@@ -32,6 +32,9 @@
 
 8.We have to mention what needs to be monitored
 
+![8](https://github.com/sabu4947/Cyber-Lab/assets/54542719/6142008e-01fa-4b2f-a53b-0187318c9d96)
+
+
 
 
 
