@@ -84,6 +84,14 @@ e) Use the NMAP command to scan multiple hosts
 
 ![6](https://github.com/sabu4947/Cyber-Lab/assets/54542719/30b6837e-3fb9-439f-87ba-f81e4cd08d39)
 
+f) Use NMAP commands to export the output in XML format.
+
+we use the -oX command
+
+Command used here is as follows
+
+nmap -sV <ip> -oX result.xml
+
 
 
 
