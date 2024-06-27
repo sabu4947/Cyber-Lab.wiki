@@ -106,6 +106,50 @@ nmap -sn <target_subnet>
 
 ![8](https://github.com/sabu4947/Cyber-Lab/assets/54542719/80b7db31-7246-42ab-985b-fe1374e02f4b)
 
+1.What is a web application firewall? How do you use Nmap to detect a WAF? Perform WAF fingerprintdetection using NMAP.
+
+A Web Application Firewall (WAF) is a security device or software designed to protect web applications by filtering and monitoring HTTP traffic between a web application and the internet. It specifically protects web applications from common web exploits and attacks such as SQL injection, cross-site scripting (XSS), and others.
+
+WAFs operate at the application layer (Layer 7 of the OSI model) and can be used to enforce security policies for HTTP traffic, ensuring that malicious requests are blocked before they reach the web application. WAFs can be implemented as hardware appliances, software, or cloud-based services.
+
+Command to perform waf
+
+nmap --script=http-waf-detect <target>
+
+![9](https://github.com/sabu4947/Cyber-Lab/assets/54542719/3f3dc9c9-b332-46cc-9bde-57a4f50e5146)
+
+2. What is EXIF data? Try to find EXIF data of images on a website using NMAP NSE.
+
+EXIF (Exchangeable Image File Format) data is metadata embedded in image files (such as JPEGs) that provides information about the image. This metadata can include:
+
+Camera make and model
+
+Exposure settings (e.g., shutter speed, aperture, ISO)
+
+Date and time the photo was taken
+
+GPS coordinates (if location data is enabled)
+
+Software used to edit the photo
+
+**Using Nmap NSE to Find EXIF Data**
+
+Nmap's Scripting Engine (NSE) includes a variety of scripts for different purposes, but it doesn't natively include a script for extracting EXIF data from images on a website. However, you can use other tools and techniques to retrieve EXIF data from images hosted on a website.
+
+**Steps to Extract EXIF Data from Images on a Website**
+
+Retrieve Image URLs from the Website:
+
+First, you need to find and download the images from the website.
+
+Extract EXIF Data:
+
+Use tools like exiftool or Python libraries like PIL (Pillow) to extract EXIF data from the downloaded images.
+
+
+
+
+
 
 
 
