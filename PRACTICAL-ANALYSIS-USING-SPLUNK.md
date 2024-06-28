@@ -73,6 +73,11 @@ In Splunk, knowledge objects are entities created to enrich, categorize, and man
 
 ![8](https://github.com/sabu4947/Cyber-Lab/assets/54542719/d710a7b6-81ca-4cad-843f-890bf55cb7bd)
 
+10.Dashboard Studio Classic Dashboard
+
+![9](https://github.com/sabu4947/Cyber-Lab/assets/54542719/82bd4651-e2f0-4058-8bef-fcf51a1ec230)
+
+
 
 
 
