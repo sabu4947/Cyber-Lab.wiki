@@ -56,6 +56,13 @@ dos attack plugin
 
 ![7](https://github.com/sabu4947/Cyber-Lab/assets/54542719/76e67884-bab6-49a4-afa0-d62685e7e745)
 
+IN victim Machine.
+
+The victim becomes slobble as soon as we enable the plugin since the target IP starts sending the victim more number of packets. Therefore, the victim's web searches just never stop loading.
+
+![8](https://github.com/sabu4947/Cyber-Lab/assets/54542719/14893766-676b-42f1-84b8-3a36aece823b)
+
+
 
 
 
