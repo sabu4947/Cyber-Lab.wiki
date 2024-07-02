@@ -92,6 +92,10 @@ Segregate Networks: Use guest networks for visitors and IoT devices to isolate t
 
 By understanding the basic workings of Wi-Fi, its various standards, and potential attack vectors, users and administrators can better protect their wireless networks against potential threats.
 
+2.Perform Wi-Fi fingerprinting.
+
+
+
 6. Learn the protocol level working of WPA3 and how it differs from WPA2.
 
 Wi-Fi Protected Access 3 (WPA3) is the latest security protocol for Wi-Fi networks, introduced by the Wi-Fi Alliance to address the limitations of WPA2 and enhance wireless security. Below is a brief overview of how WPA3 works at the protocol level and its key differences from WPA2:
