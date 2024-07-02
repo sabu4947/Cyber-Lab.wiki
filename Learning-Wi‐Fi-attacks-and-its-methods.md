@@ -94,6 +94,7 @@ By understanding the basic workings of Wi-Fi, its various standards, and potenti
 
 2.Perform Wi-Fi fingerprinting.
 
+![1](https://github.com/sabu4947/Cyber-Lab/assets/54542719/b796284f-6e9a-4341-87b9-95c3a9cb7d1b)
 
 
 6. Learn the protocol level working of WPA3 and how it differs from WPA2.
