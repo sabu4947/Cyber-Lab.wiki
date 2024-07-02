@@ -1,0 +1,30 @@
+**TOOLS USED HERE**
+
+**ETTERCAP**
+
+**USAGE OF TOOL**
+
+Ettercap is a comprehensive suite for man-in-the-middle attacks on local area networks. It supports active and passive dissection of many protocols and includes many features for network and host analysis.
+
+![1](https://github.com/sabu4947/Cyber-Lab/assets/54542719/3846b4c1-e9e3-4f9d-8d93-7640ec1457dd)
+
+**ARP Cache Poisoning**
+
+ARP cache poisoning, also known as ARP spoofing, is a technique used to intercept and manipulate network traffic. This attack exploits the Address Resolution Protocol (ARP), which is responsible for mapping IP addresses to MAC (Media Access Control) addresses in a local network.
+
+**PREVENTION**
+
+Preventing ARP cache poisoning (ARP spoofing) involves implementing several security measures to protect your network from unauthorized manipulation of ARP tables. Here are some effective methods to prevent ARP spoofing attacks:
+
+1. Use ARP Spoofing Detection Tools
+
+Implementing tools that detect and alert you to ARP spoofing attempts can help you quickly identify and mitigate attacks. These tools monitor ARP traffic and detect anomalies such as multiple devices responding with the same MAC address for different IP addresses.
+
+**PERFORMING THE ATTACK**
+
+Performing an ARP cache poisoning (ARP spoofing) attack involves manipulating the Address Resolution Protocol (ARP) to associate a different MAC address with a target IP address on a local network.
+
+![1](https://github.com/sabu4947/Cyber-Lab/assets/54542719/dcd95445-117b-4b87-a6da-396ca036a55f)
+
+
+
