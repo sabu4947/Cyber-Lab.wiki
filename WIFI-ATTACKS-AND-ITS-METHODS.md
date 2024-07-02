@@ -50,6 +50,9 @@ Hidden SSID: The network name (SSID) can be hidden to prevent it from appearing 
 
 802.11ax (WiFi 6): The latest standard, offering higher data rates, increased capacity, and better performance in congested areas.
 
+![image](https://github.com/sabu4947/Cyber-Lab/assets/54542719/fdca3fe4-6c41-4ced-9dec-bd9ad66c5f39)
+
+
 
 
 
