@@ -36,6 +36,21 @@ The target is 10.0.2.3 and target gateway is 10.0.2.4
 
 Arp poisoning attack is performed.
 
+**Perform Denial of Service (DoS) attacks using ARP Cache Poisoning attacks.**
+
+The DoS (Denial of Service) attack plugin in ettercap is used to overload a target system or network with traffic in order to prevent the system or network from operating normally. This attack aims to prevent authorised users from accessing the target system or network. The way the DoS attack plugin in ettercap operates is by flooding the target with a lot of network traffic. Requests sent over the network, such as HTTP or DNS inquiries, might be considered genuine traffic.
+
+As like the previous steps,
+
+Scan for hosts
+
+Add hosts as target (only the target ip & not the gateway ip)
+
+Start arp poisoning the victim.
+
+![5](https://github.com/sabu4947/Cyber-Lab/assets/54542719/585e8cb5-ce9f-455c-8231-e63596671fc0)
+
+
 
 
 
