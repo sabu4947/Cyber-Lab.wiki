@@ -50,6 +50,11 @@ Start arp poisoning the victim.
 
 ![5](https://github.com/sabu4947/Cyber-Lab/assets/54542719/585e8cb5-ce9f-455c-8231-e63596671fc0)
 
+dos attack plugin
+
+![6](https://github.com/sabu4947/Cyber-Lab/assets/54542719/c6ec2965-6531-430e-9120-56a1d90a591d)
+
+
 
 
 
