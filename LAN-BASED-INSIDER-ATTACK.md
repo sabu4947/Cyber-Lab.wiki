@@ -24,7 +24,18 @@ Implementing tools that detect and alert you to ARP spoofing attempts can help y
 
 Performing an ARP cache poisoning (ARP spoofing) attack involves manipulating the Address Resolution Protocol (ARP) to associate a different MAC address with a target IP address on a local network.
 
-![1](https://github.com/sabu4947/Cyber-Lab/assets/54542719/dcd95445-117b-4b87-a6da-396ca036a55f)
+![2](https://github.com/sabu4947/Cyber-Lab/assets/54542719/c46f38ac-621f-4074-81f4-65f70197387a)
+
+now we have to find the victim gateway
+
+![3](https://github.com/sabu4947/Cyber-Lab/assets/54542719/e6897738-c126-4bb1-917e-4553cb352e23)
+
+The target is 10.0.2.3 and target gateway is 10.0.2.4
+
+![4](https://github.com/sabu4947/Cyber-Lab/assets/54542719/848659bd-e7a9-44b1-a514-349488a70382)
+
+
+
 
 
 
