@@ -75,7 +75,12 @@ ICMP
 
 ![4](https://github.com/sabu4947/Cyber-Lab/assets/54542719/c6041634-89a4-49f2-ae75-1a21098c06f1)
 
-Added victim and gateway in target 1 and 2
+pinging from victim
+
+![5](https://github.com/sabu4947/Cyber-Lab/assets/54542719/775ec619-8074-4a57-baba-45f16645b66f)
+
+
+
 
 
 
