@@ -58,3 +58,8 @@ Enable DNS spoofing from the "Plugins" menu by selecting "Manage the plugins" an
 
 Finally, start the MITM attack by clicking on "Mitm" > "ARP poisoning", select "Sniff remote connections", and click "OK".
 
+Now we search for the lists of hosts
+
+![1](https://github.com/sabu4947/Cyber-Lab/assets/54542719/369b4e69-d521-44f5-b3f6-865202c57982)
+
+
