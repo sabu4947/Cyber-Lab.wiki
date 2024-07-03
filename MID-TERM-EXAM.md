@@ -62,4 +62,10 @@ Now we search for the lists of hosts
 
 ![1](https://github.com/sabu4947/Cyber-Lab/assets/54542719/369b4e69-d521-44f5-b3f6-865202c57982)
 
+Added the victim and gateway to target 2 and 1.
+
+
+![2](https://github.com/sabu4947/Cyber-Lab/assets/54542719/8ad14b3d-d39e-4a25-b90a-ab59849f4f12)
+
+
 
