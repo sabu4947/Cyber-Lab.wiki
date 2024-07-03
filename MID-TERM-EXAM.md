@@ -101,6 +101,18 @@ Analyse the decrypted traffic using tools to identify the malicious/suspicious a
 
 Wordlist is generating
 
+![9](https://github.com/sabu4947/Cyber-Lab/assets/54542719/b88c7223-18c0-44be-b1f6-d3133ddb5812)
+
+Creating it in to 16 bytes
+
+![10](https://github.com/sabu4947/Cyber-Lab/assets/54542719/0605f9f4-7d9b-4135-b780-0ac38ca7be16)
+
+![11](https://github.com/sabu4947/Cyber-Lab/assets/54542719/ae6e577b-982a-4116-a9c2-4de6d23ef3cc)
+
+
+
+
+
 
 
 
