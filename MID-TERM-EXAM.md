@@ -96,6 +96,9 @@ Explore and create an Alert for similar attacks in the Future. (5 Marks)
 
 ![8](https://github.com/sabu4947/Cyber-Lab/assets/54542719/be35ccfe-76ca-41d5-bbb2-4786d1e8ea22)
 
+3.Use the given PCAP file to analyse and answer the following questions: Decrypt the traffic by cracking the password using appropriate tools and techniques. It is a must to mention briefly your method of cracking the password in the documentation. [HINT: password length – 16, Capital letter – 2, numerals – 6, It is a repetition of the same word as [CyberCyber].[6 Marks]
+Analyse the decrypted traffic using tools to identify the malicious/suspicious activity recorded in the WLAN. [4 Marks]
+
 
 
 
