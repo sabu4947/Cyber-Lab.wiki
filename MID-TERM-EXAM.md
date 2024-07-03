@@ -1,0 +1,60 @@
+1.Use the arpspoof tool to perform the following attacks [10 Marks] Use ARP packets to perform the DNS spoofing attack. Whatever the website the user types, it should navigate to http://testphp.vulnweb.com/login.php as a part of the attack.
+Use ICMP Packets to perform only DDOS attacks over the victim.
+
+**DNS Spoofing**
+
+DNS spoofing in Ettercap involves intercepting DNS requests and sending false responses to redirect users to malicious sites. Here’s how you can set up DNS spoofing in Ettercap:
+
+**Steps to Perform DNS Spoofing with Ettercap**
+
+Open Ettercap:
+
+Open a terminal and run sudo ettercap -G to start the Ettercap GUI.
+
+Set Up Network Interface:
+
+Select the network interface (e.g., eth0, wlan0) you want to use for the attack.
+
+Scan for Hosts:
+
+Click on the "Hosts" menu and then "Scan for hosts" to identify potential targets on the network.
+
+Add Targets:
+
+After scanning, go to the "Hosts List" to see the discovered hosts.
+Select the target machine and add it to the target list. You can add multiple targets if needed.
+
+Configure DNS Spoofing:
+
+Open the Ettercap filter editor from the "Filters" menu.
+
+Write a DNS spoofing filter. Here is an example filter:
+
+plaintext
+Copy code
+if (ip.proto == UDP && udp.dst == 53) {
+    if (search(DATA.data, "www.targetsite.com")) {
+        msg("DNS request for www.targetsite.com\n");
+        replace("www.targetsite.com", "www.spoofedsite.com");
+        msg("Spoofing www.targetsite.com to www.spoofedsite.com\n");
+        checksum(TCP);
+    }
+}
+Save the filter with a .ecf extension (e.g., dnsspoof.ecf).
+
+Compile the filter by running etterfilter dnsspoof.ecf -o dnsspoof.ef in the terminal.
+
+Load the Filter in Ettercap:
+
+In Ettercap, go to "Filters" > "Load a filter" and select the compiled filter file (e.g., dnsspoof.ef).
+
+Start the Attack:
+
+Enable the Unified Sniffing mode by clicking on "Sniff" > "Unified sniffing".
+
+Select the network interface you are using.
+
+Enable DNS spoofing from the "Plugins" menu by selecting "Manage the plugins" and then activating the dns_spoof plugin.
+
+Finally, start the MITM attack by clicking on "Mitm" > "ARP poisoning", select "Sniff remote connections", and click "OK".
+
