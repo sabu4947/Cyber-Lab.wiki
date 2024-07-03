@@ -67,5 +67,15 @@ Added the victim and gateway to target 2 and 1.
 
 ![2](https://github.com/sabu4947/Cyber-Lab/assets/54542719/8ad14b3d-d39e-4a25-b90a-ab59849f4f12)
 
+Open plugins, started dns spoofing and also arp poisoning
+
+![3](https://github.com/sabu4947/Cyber-Lab/assets/54542719/d5f08b42-7da3-4420-9317-09eec2575b1e)
+
+ICMP
+
+![4](https://github.com/sabu4947/Cyber-Lab/assets/54542719/c6041634-89a4-49f2-ae75-1a21098c06f1)
+
+
+
 
 
