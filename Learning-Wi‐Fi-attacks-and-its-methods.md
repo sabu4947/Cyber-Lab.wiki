@@ -217,6 +217,11 @@ We are using the crunch command
 
 ![3](https://github.com/sabu4947/Cyber-Lab/assets/54542719/16849ec3-ce5b-4ea5-8e15-953a555e1a49)
 
+Now, we start wifiphisher
+
+![4](https://github.com/sabu4947/Cyber-Lab/assets/54542719/01d70ee6-ec7c-448a-8bbd-b577d813f93b)
+
+
 
 6. Learn the protocol level working of WPA3 and how it differs from WPA2.
 
