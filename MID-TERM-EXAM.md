@@ -79,6 +79,11 @@ pinging from victim
 
 ![5](https://github.com/sabu4947/Cyber-Lab/assets/54542719/775ec619-8074-4a57-baba-45f16645b66f)
 
+Now we use wireshark to find the packets
+
+![6](https://github.com/sabu4947/Cyber-Lab/assets/54542719/b01394b5-6e81-4753-b64e-876b70373b90)
+
+
 
 
 
