@@ -213,6 +213,11 @@ We are using the crunch command
 
 ![2](https://github.com/sabu4947/Cyber-Lab/assets/54542719/c243e054-33b4-4470-b63a-f9a08e8b957e)
 
+5. Use Rouge AP (WifiPhisher) to create an Evil twin, perform a basic phishing attack using this rouge AP, and document the difference between the two attacks you have performed.
+
+![3](https://github.com/sabu4947/Cyber-Lab/assets/54542719/16849ec3-ce5b-4ea5-8e15-953a555e1a49)
+
+
 6. Learn the protocol level working of WPA3 and how it differs from WPA2.
 
 Wi-Fi Protected Access 3 (WPA3) is the latest security protocol for Wi-Fi networks, introduced by the Wi-Fi Alliance to address the limitations of WPA2 and enhance wireless security. Below is a brief overview of how WPA3 works at the protocol level and its key differences from WPA2:
