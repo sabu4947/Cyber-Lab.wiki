@@ -83,6 +83,11 @@ Now we use wireshark to find the packets
 
 ![6](https://github.com/sabu4947/Cyber-Lab/assets/54542719/b01394b5-6e81-4753-b64e-876b70373b90)
 
+Icmp Redirection done
+
+![7](https://github.com/sabu4947/Cyber-Lab/assets/54542719/5ea14cd8-33b3-456c-a361-7622d92ffa53)
+
+
 
 
 
