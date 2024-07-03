@@ -90,6 +90,14 @@ Icmp Redirection done
 Applying dos attack
 
 
+2.Use Splunk to answer the following questions: Capture these above attacks using Splunk in an active or passive method. (10 Marks)
+Identify and Analyse the Indicator of Compromise for the attack. (5 Marks)
+Explore and create an Alert for similar attacks in the Future. (5 Marks)
+
+![8](https://github.com/sabu4947/Cyber-Lab/assets/54542719/be35ccfe-76ca-41d5-bbb2-4786d1e8ea22)
+
+
+
 
 
 
