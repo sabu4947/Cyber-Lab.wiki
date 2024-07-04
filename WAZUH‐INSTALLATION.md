@@ -14,3 +14,6 @@ Download Ova file in virtual box
 Now we verify whether wazuh is working or not
 
 ![2](https://github.com/sabu4947/Cyber-Lab/assets/54542719/8197fe1d-463a-494a-8b27-1921346173fa)
+
+![4](https://github.com/sabu4947/Cyber-Lab/assets/54542719/be70483d-9907-4e2a-9dfc-4ee0d1c580af)
+
