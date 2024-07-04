@@ -21,5 +21,12 @@ Now we verify whether wazuh is working or not
 
 ![5](https://github.com/sabu4947/Cyber-Lab/assets/54542719/edf95da8-acac-4f07-9af2-6e087d341b79)
 
+we start wazuh agent in kali
+
+![image](https://github.com/sabu4947/Cyber-Lab/assets/54542719/acbe3e6b-8b9e-4266-b518-b2ebab37a7fb)
+
+
+
+
 
 
