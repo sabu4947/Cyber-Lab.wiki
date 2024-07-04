@@ -17,3 +17,6 @@ Now we verify whether wazuh is working or not
 
 ![4](https://github.com/sabu4947/Cyber-Lab/assets/54542719/be70483d-9907-4e2a-9dfc-4ee0d1c580af)
 
+* In Wazuh Manager we have to add the ip of wazuh server
+
+
