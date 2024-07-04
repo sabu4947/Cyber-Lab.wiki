@@ -25,6 +25,11 @@ we start wazuh agent in kali
 
 ![image](https://github.com/sabu4947/Cyber-Lab/assets/54542719/acbe3e6b-8b9e-4266-b518-b2ebab37a7fb)
 
+now we check the status of wazuh agent
+
+![image](https://github.com/sabu4947/Cyber-Lab/assets/54542719/8e31e9ed-bf8c-4bb7-b83a-a057639ca5aa)
+
+
 
 
 
